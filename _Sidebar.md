@@ -1,7 +1,8 @@
-  * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-  * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-  * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Home](https://github.com/Auriium/beetle/wiki)
+  * Basics
+    * [Installing the Dependencies](https://github.com/Auriium/beetle/wiki/Basics:-Installing-the-dependencies)
+    * [Getting a Beetle](https://github.com/Auriium/beetle/wiki/Basics:-Getting-a-Beetle-from-your-version-specific-Factory)
+  * Concepts
+    * [Installing the Dependencies](https://github.com/Auriium/beetle/wiki/Basics:-Installing-the-dependencies)
+    * [Getting a Beetle](https://github.com/Auriium/beetle/wiki/Basics:-Getting-a-Beetle-from-your-version-specific-Factory)
   * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
